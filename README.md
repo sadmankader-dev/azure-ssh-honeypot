@@ -2,7 +2,7 @@
 
 A decoy SSH server that records real attacks from the internet. It runs [Cowrie](https://github.com/cowrie/cowrie) on a hardened Ubuntu server in Microsoft Azure.
 
-**Status:** live and collecting data since 25 December 2026. Analysis and results are coming next.
+**Status:** live and collecting data since 25 December 2026. First-day results, detections and an incident report are in my [Threat Detection Lab](https://github.com/sadmankader-dev/threat-detection-lab).
 
 ## What it does
 
